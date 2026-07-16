@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "remotee-state-86s-dev"
+    bucket = "remotee-state-86s-devv"
     key    = "roboshop-dev-sg"
     region = "us-east-1"
     use_lockfile = true
